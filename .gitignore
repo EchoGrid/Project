@@ -1,0 +1,48 @@
+# Dependencies
+**/node_modules/
+
+# Next.js and other generated build output
+**/.next/
+**/out/
+**/dist/
+**/build/
+**/coverage/
+**/.vercel/
+**/.cache/
+
+# Local environment files and credentials
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.template
+
+# Logs and local runtime files
+**/*.log
+**/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.seed
+
+# Local media, uploads, and generated application data
+**/uploads/
+**/media/
+*.mp4
+*.webm
+*.mov
+*.m4v
+*.mkv
+
+# TypeScript / Next.js generated files
+**/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.pem
+.idea/
+.vscode/
